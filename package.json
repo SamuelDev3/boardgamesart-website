@@ -1,0 +1,9 @@
+{
+  "name": "boardgamesart-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website and Markdown blog builder for Board Games Art (Cloudflare Pages + Pages CMS).",
+  "scripts": {
+    "build": "node build.js"
+  }
+}
