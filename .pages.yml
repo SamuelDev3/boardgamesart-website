@@ -7,30 +7,67 @@ content:
     label: Blog Posts
     type: collection
     path: content/posts
-    format: yaml-frontmatter
-    filename: "{primary}.md"
+    filename: "{year}-{month}-{day}-{primary}.md"
     view:
-      fields: [title, category, date, cover_image]
+      fields: [title, category, date]
+      primary: title
+      sort: [date, title]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
-        label: Title
+        label: Title (H1)
         type: string
         required: true
       - name: date
-        label: Date
+        label: Publish Date
         type: date
         required: true
+      - name: updated_date
+        label: Last Updated Date (Optional)
+        type: date
+        required: false
       - name: category
         label: Category
         type: string
         required: true
+        default: Hiring Guide
+      - name: author
+        label: Author
+        type: string
+        required: false
+        default: Board Game Art Editorial Team
       - name: cover_image
         label: Cover Image
         type: image
+        required: false
+      - name: cover_alt
+        label: Cover Image Alt Text (SEO)
+        type: string
+        required: false
+        description: Descriptive alt text including your primary keyword for Google Images SEO.
       - name: excerpt
         label: Excerpt
         type: text
         required: true
+        description: Short summary displayed on the blog index card and under the article headline.
+      - name: seo_title
+        label: SEO Title Tag (Optional, max 60 chars)
+        type: string
+        required: false
+        description: Optional custom search title tag. Defaults to the post Title if left blank.
+      - name: meta_description
+        label: SEO Meta Description (Optional, 130 to 160 chars)
+        type: text
+        required: false
+        description: Optional search engine snippet description. Defaults to the Excerpt if left blank.
+      - name: keywords
+        label: Target SEO Keywords (Comma separated)
+        type: string
+        required: false
+        description: "Example: board game art, tabletop game illustrator, Kickstarter game art"
       - name: body
         label: Body
         type: rich-text
+        required: true
