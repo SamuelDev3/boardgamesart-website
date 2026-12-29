@@ -42,4 +42,4 @@ When preparing for manufacturing, confirm three technical requirements upfront:
 
 ## Ready to Bring Your Game to Life?
 
-Whether you need a single box cover or a full illustration package for a Kickstarter launch, we’re happy to review your asset list and prepare a custom estimate. [Request a free draft and quote](/contact.html) to get started.
+Whether you need a single box cover or a full illustration package for a Kickstarter launch, we’re happy to review your asset list and prepare a custom estimate. [Request a free draft and quote](/contact) to get started.

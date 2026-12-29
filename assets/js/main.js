@@ -514,7 +514,7 @@
 
   function renderBlogCard(post) {
     const slug = encodeURIComponent(post.slug);
-    const postUrl = `post.html?slug=${slug}`;
+    const postUrl = `/post?slug=${slug}`;
     const coverSrc = escapeHtml(resolveAssetUrl(post.cover_image || 'assets/images/blog/board-game-art-guide.jpg'));
     const title = escapeHtml(post.title);
     const category = escapeHtml(post.category || 'Guides');
@@ -604,7 +604,7 @@
 
       // Update SEO metadata dynamically
       const fullTitle = `${post.title} | Board Games Art`;
-      const postCanonical = `https://boardgamesart.com/post.html?slug=${encodeURIComponent(post.slug)}`;
+      const postCanonical = `https://boardgamesart.com/post?slug=${encodeURIComponent(post.slug)}`;
       const absCover = post.cover_image
         ? /^https?:\/\//i.test(post.cover_image)
           ? post.cover_image
